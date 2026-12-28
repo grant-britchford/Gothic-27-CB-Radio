@@ -1,10 +1,10 @@
-<!-- Gothic-27 controlled document | Revision 0.1 DRAFT -->
+<!-- Gothic-27 controlled document | Revision 0.2 DRAFT -->
 
 # ENGINEERING DESIGN DECISION & REVISION LOG
 
 **Gothic-27 | Custom CB Radio**
 
-Document ID: G27-DEC-001  |  Revision: 0.1  |  Status: DRAFT  |  28 December 2026
+Document ID: G27-DEC-001  |  Revision: 0.2  |  Status: DRAFT  |  28 December 2026
 
 Project owner: Grant Britchford  |  Approval: Pending
 
@@ -39,6 +39,7 @@ Record why important engineering choices were made, alternatives considered, evi
 | G27-DEC-007 | CAD software and exchange formats | Tool selection not yet formally confirmed | DEFERRED | G27-CAD-001 |
 | G27-DEC-008 | Electronics bench equipment | Determine specifications before purchase | DEFERRED | G27-BOM-001 |
 | G27-DEC-009 | GitHub sharing visibility | Repository established; visibility and publication checks to confirm | PROPOSED | G27-DOC-001 |
+| G27-DEC-022 | Concept Artwork Approval | Gothic-27 Concept Design 001 acceptedas the visual reference for subsequent enginerring development. | APPROVED | G27-CON-001 |
 
 CHOSEN denotes a project preference or direction, not formal technical approval. No unverified dimensions, RF parameters or component specifications have been treated as decided.
 
@@ -125,4 +126,5 @@ Linked change request / superseding decision: __________________________________
 Related: G27-DOC-001, G27-REQ-001, G27-CAD-001, G27-EL-001, G27-BOM-001, G27-FAB-001, G27-TST-001, G27-RSK-001 and G27-ADM-001.
 
 0.1 | 28 December 2026 | Initial decision and engineering change-control register | Draft
+0.2 | 28 December 2026 | Added G27-DEC-022, Concept Artwork Approval | Draft
 
